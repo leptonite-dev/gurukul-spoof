@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Brightchamps Local Storage Setter",
+  "version": "1.0",
+  "description": "Sets specific local storage keys for dronacharya.brightchamps.com at the earliest opportunity.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://dronacharya.brightchamps.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
